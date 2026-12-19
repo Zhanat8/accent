@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Акцент — салон красоты</title>
+<meta name="description" content="Салон красоты «Акцент»: стрижки, окрашивание, укладки, биозавивка, брови, маникюр, педикюр, депиляция. Работаем до 20:00.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Marck+Script&family=Oranienbaum&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap top__in">
+    <a class="brand" href="#top" aria-label="Акцент — на главную">
+      <span class="brand__mark">
+        <i>А</i>
+      </span>
+      <span class="brand__name">Акцент</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#uslugi">Услуги</a>
+      <a href="#salon">Салон</a>
+      <a href="#mastera">Мастерам</a>
+      <a href="#kontakty">Время работы</a>
+    </nav>
+    <a class="pill" href="#uslugi">Все услуги</a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="dot"></span> Салон красоты · волосы · брови · ногти</p>
+
+    <h1 class="hero__title">
+      <span class="t1">Красота</span>
+      <span class="t2"><i class="script">с</i> акцентом</span>
+    </h1>
+
+    <div class="hero__row">
+      <div class="hero__text">
+        <p class="lead">Стрижки и окрашивание любой сложности, уход, брови, маникюр и педикюр — в одном салоне.</p>
+        <div class="hero__cta">
+          <a class="btn" href="#uslugi">Услуги салона</a>
+          <a class="link" href="#kontakty">Время работы <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+
+      <aside class="arch" aria-label="Коротко о салоне">
+        <svg class="badge" viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circ" d="M60,60 m-47,0 a47,47 0 1,1 94,0 a47,47 0 1,1 -94,0"/></defs>
+          <text><textPath href="#circ" textLength="292" lengthAdjust="spacing">Салон «Акцент» · красота с акцентом · </textPath></text>
+        </svg>
+        <span class="arch__a" aria-hidden="true">А</span>
+        <dl class="facts">
+          <div><dt>Направлений услуг</dt><dd>6</dd></div>
+          <div><dt>Опыт мастеров</dt><dd>от 5<small> лет</small></dd></div>
+          <div><dt>Работаем до</dt><dd>20:00</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div class="ticker-wrap" aria-hidden="true"><div class="ticker">
+  <div class="ticker__track">
+    <span>стрижки</span><span>окрашивание</span><span>укладки</span><span>причёски</span><span>биозавивка</span><span>брови</span><span>маникюр</span><span>педикюр</span><span>депиляция</span>
+    <span>стрижки</span><span>окрашивание</span><span>укладки</span><span>причёски</span><span>биозавивка</span><span>брови</span><span>маникюр</span><span>педикюр</span><span>депиляция</span>
+  </div>
+</div></div>
+
+<!-- SERVICES -->
+<section class="sec" id="uslugi">
+  <div class="wrap">
+    <header class="sec__head">
+      <p class="eyebrow">Что мы делаем</p>
+      <h2>Услуги <em>салона</em></h2>
+    </header>
+
+    <ol class="bento">
+      <li class="tile tile--hair">
+        <span class="num">01</span>
+        <div>
+          <h3>Волосы</h3>
+          <p>Стрижки, укладки и причёски на каждый день и для особых случаев.</p>
+          <span class="tag">стрижки · укладки · причёски</span>
+        </div>
+      </li>
+      <li class="tile tile--color">
+        <span class="num">02</span>
+        <span class="tile__script" aria-hidden="true">любой сложности</span>
+        <div>
+          <h3>Окрашивание</h3>
+          <p>Работаем с любой сложностью цвета. В салоне полная палитра красителей и технические линейки.</p>
+        </div>
+      </li>
+      <li class="tile tile--care">
+        <span class="num">03</span>
+        <div>
+          <h3>Уход и биозавивка</h3>
+          <p>Восстановление и уход за волосами, мягкая биозавивка для объёма и формы.</p>
+        </div>
+      </li>
+      <li class="tile tile--brows">
+        <span class="num">04</span>
+        <div>
+          <h3>Брови</h3>
+          <p>Окраска и коррекция — аккуратная форма без лишнего.</p>
+        </div>
+      </li>
+      <li class="tile tile--nails">
+        <span class="num">05</span>
+        <div>
+          <h3>Ногти</h3>
+          <p>Маникюр и педикюр в спокойной обстановке.</p>
+        </div>
+      </li>
+      <li class="tile tile--epil">
+        <span class="num">06</span>
+        <div>
+          <h3>Депиляция</h3>
+          <p>Деликатно и без спешки.</p>
+        </div>
+      </li>
+    </ol>
+    <p class="note">Актуальные цены и свободное время уточняйте у администратора салона.</p>
+  </div>
+</section>
+
+<!-- SALON -->
+<section class="sec sec--dark" id="salon">
+  <span class="ghost" aria-hidden="true">А</span>
+  <div class="wrap salon">
+    <div class="salon__quote">
+      <p class="eyebrow eyebrow--light">О нас</p>
+      <blockquote>Всё для красоты — <em>под одной крышей.</em></blockquote>
+    </div>
+    <ul class="salon__list">
+      <li><b>Комплексно</b><span>Волосы, брови, ногти и депиляция — не нужно ходить в разные места.</span></li>
+      <li><b>Профессионально</b><span>Мастера с опытом от 5 лет и владением техниками окрашивания.</span></li>
+      <li><b>Уютно</b><span>Чай и кофе для гостей, спокойная атмосфера.</span></li>
+    </ul>
+  </div>
+</section>
+
+<!-- JOBS -->
+<section class="sec" id="mastera">
+  <div class="wrap jobs">
+    <div class="jobs__head">
+      <p class="eyebrow">Вакансия</p>
+      <h2>Ищем <em>комплексного мастера</em></h2>
+      <p class="lead">Если вы любите свою работу и хотите расти — приходите к нам.</p>
+      <a class="btn btn--ghost" href="#usloviya">Условия работы</a>
+      <p class="mini">Оплата 60/40 · красители и расходные материалы — от салона</p>
+    </div>
+
+    <div class="letter" id="usloviya">
+      <span class="stamp" aria-hidden="true">ищем<br>тебя</span>
+      <div class="letter__col">
+        <h3>Мы ждём</h3>
+        <ul>
+          <li>комплексного мастера;</li>
+          <li>стаж работы от 5 лет;</li>
+          <li>владение техниками окрашивания.</li>
+        </ul>
+      </div>
+      <div class="letter__col">
+        <h3>Мы даём</h3>
+        <ul>
+          <li>всю палитру красителей и технические линейки;</li>
+          <li>расходные материалы;</li>
+          <li>профессиональный рост;</li>
+          <li>оплату 60/40;</li>
+          <li>оборудованную кухню, чай и кофе;</li>
+          <li>клиентская база приветствуется.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOURS -->
+<section class="sec sec--blush" id="kontakty">
+  <div class="wrap contacts">
+    <div>
+      <p class="eyebrow">Время работы</p>
+      <h2>Ждём вас <em>в «Акценте»</em></h2>
+      <div>
+        <p class="addr">Работаем до 20:00</p>
+        <p class="mini">Точный график уточняйте у администратора при записи.</p>
+      </div>
+      <div class="hero__cta">
+        <a class="btn" href="#uslugi">Услуги салона</a>
+        <a class="link" href="#mastera">Работа в салоне <span aria-hidden="true">↑</span></a>
+      </div>
+    </div>
+    <div class="map">
+      <a class="map__link" href="#salon">
+        <span>О салоне</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__in">
+      <span>© <span id="y">2026</span> Салон красоты «Акцент»</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+    <div class="foot__word" aria-hidden="true">Акцент</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
